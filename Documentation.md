@@ -1,10 +1,10 @@
 
 # Gen AI Components:
 
-## Encoding (Nemerical Representation):
+## Encoding (Numerical Representation):
 **Encoding** is the process of transforming raw input — text, images, audio — into a numerical representation the model can work with. Think of it as translating human-readable data into a language math understands.
 
-It is primarily conerting raw data into numerical form (Often sparce) without necessarily preserving semantic meaning.
+It is primarily converting raw data into numerical form (Often sparce) without necessarily preserving semantic meaning.
 
  ***Types of Encodings:***
 - One-hot encoding: Each word gets its own slot -- exactly 1, everything else 0
