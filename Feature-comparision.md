@@ -37,7 +37,24 @@ The core problem is the same everywhere: isolate dependencies per project. But t
 ## UV
 `uv` is a modern, extremely fast Python package manager and project tool built by Astral (same team behind the ruff linter), written in Rust. It's a drop-in replacement for pip but does much more.
 
-<span style"color: green"></span>
+### 💠 <span style="color:green">Check UV Installed </span>
+
+```
+UV --version
+```
+
+### 💠 Install UV (if not installed)
+
+```
+pip install uv
+```
+
+### 🔹 Initialize Project
+```
+uv init
+```
+
+
 
 
 
