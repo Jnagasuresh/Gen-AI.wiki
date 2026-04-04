@@ -1,4 +1,15 @@
 
+
+### Prompt Engineering
+`How to talk to your model - Zero short/one short/few short`
+
+
+### Context Engineering 
+`What needs to be worked on - Information - docs/files/images/videos/audio`
+
+### Harness Engineering 
+`Agents/Skills/memory/plugins/documentation/HEARTBEAT - .md files`
+
 ✅ ``` ":white_check_mark" ```
 :X: ``` ":x:"```
 ❎ ``` ":negative_squared_cross_mark" ```
