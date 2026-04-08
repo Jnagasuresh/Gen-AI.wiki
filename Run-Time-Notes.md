@@ -1,3 +1,9 @@
+
+git merge --squash <feature-branch>
+git rebase -i HEAD~10
+  -- Git push -f
+
+
 ### 4th APR, 2026
 
 ## Encoding and Embedding
