@@ -36,3 +36,50 @@ Q) How do you maintain consistency in scripts when multiple team members use AI?
 Answer: Use custom instructions (like .github/copilot-instructions.md) to define team-wide coding standards that the CLI should follow.
 
 [link to beginner guide] (https://github.com/github/copilot-cli-for-beginners)
+
+## Commands
+### /fleet:
+  is a slash command in Copilot CLI that enables Copilot to simultaneously work with multiple subagents in parallel.  there's a behind-the-scenes orchestrator that plans and breaks your objective into independent work items and dispatches multiple agents to execute them simultaneously
+
+#### Interactive mode
+```
+/fleet <your task description>
+```
+#### non-Interactive mode
+```
+/fleet <your task description> --no-ask-user
+```
+**Assigning custom agents to specific tasks**
+```
+/fleet Use @technical-writer.md for all docs tasks and the default agent for code changes.
+```
+**Best Use Cases**
+- Multi-file refactoring
+- Feature spanning multiple layers
+- Documentation generatin
+- Test suite Creation
+- Open source / repo mainteance
+- Independent code modificaitons
+### /resume
+### /plan
+### /delegate
+The /delegate command lets you push your current session to Copilot cloud agent on GitHub. This lets you hand off work while preserving all the context Copilot needs to complete your task
+
+The key distinction from /fleet is that /delegate offloads work to GitHub's cloud infrastructure, not local subagents — meaning your terminal is completely free while the task runs remotely.
+
+**Usage**
+```
+/delegate complete the API integration tests and fix any failing edge cases
+```
+Running the /delegate TASK-DESCRIPTION slash command will commit any unstaged changes to a new branch. After that, Copilot coding agent will open a draft pull request, make changes in the background, and then request a review from you. Copilot will provide a link to the pull request and its coding agent's session in your terminal once this process begins
+
+### /diff
+### /mcp
+### /chronicle improve
+### /research
+
+### /clear
+### /exit
+### /quit
+### /session
+### /usage
