@@ -36,6 +36,11 @@ Decoder Side:
 10. Add & Layer Normalization
 11. Linear layer
 
+**Encoder side** — the encoder reads the full input simultaneously. Steps 1–3 convert raw tokens into positionally-aware vectors. Steps 4–7 form one encoder block: self-attention lets every token look at every other token, then a feed-forward network processes each token independently. Both sub-layers use residual connections + layer norm to stabilize training. This block repeats N times (typically 6 in the original paper), building richer representations with each pass. The final encoder output produces the Key (K) and Value (V) matrices that the decoder will use.
+
+**Decoder side** — the decoder generates tokens one at a time, auto-regressively. Step 1's "shifted right" means the target sentence is offset by one position during training (the model predicts the next word, not the current one). Steps 4–6 form the first sub-block: masked self-attention ensures the decoder can only see past tokens, not future ones. Step 7 is the crucial cross-attention — the decoder's Query (Q) vectors attend to the encoder's K and V outputs, which is how the model connects source and target. Steps 9–10 are another FFN + norm block. Step 11's linear layer projects the hidden states to vocabulary size, and softmax picks the next token.
+
+
 [Transformer paper](https://jalammar.github.io/illustrated-transformer/)
 
 ## Transformer architecture diagram:
