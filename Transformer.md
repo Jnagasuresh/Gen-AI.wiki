@@ -36,3 +36,6 @@ Decoder Side:
 10. Add & Layer Normalization
 11. Linear layer
 
+## Transformer architecture diagram:
+
+<img width="727" height="1024" alt="image" src="https://github.com/user-attachments/assets/2ef7aaac-9129-463d-8b55-aae9f22585ac" />
