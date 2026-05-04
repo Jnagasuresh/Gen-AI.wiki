@@ -83,3 +83,15 @@ Running the /delegate TASK-DESCRIPTION slash command will commit any unstaged ch
 ### /quit
 ### /session
 ### /usage
+
+- one can use copilot directly from command prompt instead of using interactive copilot 
+Eg: Open your OS terminal (cmd, PowerShell, Git Bash, VS Code integrated terminal, etc.).
+
+Run:
+```
+copilot -p "In Git, how can I apply a commit from another branch"
+```
+- You can add the -s flag to tell the CLI to output only Copilot's response, omitting the additional usage information.
+```
+copilot -sp "YOUR PROMPT HERE"
+```
