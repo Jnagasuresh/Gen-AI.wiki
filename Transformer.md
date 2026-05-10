@@ -6,6 +6,26 @@
 
 - Example: Language Translation -> Google Translation app
 
+- Before this Transformer, AI models (like LSTMs and standard Encoder-Decoders) were like people reading a book word-by-word, often forgetting the beginning of the chapter by the time they reached the end. The Transformer changed this by allowing the model to look at the entire text at once.
+
+#### **The Problems with Previous Architectures(RNNs & Long Short-term Memory(LSTM) networks**
+
+Prior to Transformers, the industry relied on Recurrent Neural Networks (RNNs) and Long Short-Term Memory (LSTM) networks. They faced three massive "bottlenecks":
+
+**A.** The Sequential Bottleneck (No Parallelism)
+LSTMs process data step-by-step. To understand the 10th word in a sentence, the model must first process words 1 through 9 in order.  
+
+The Problem: You cannot use the full power of modern GPUs. If you have a massive dataset, you can't split the sentence across multiple processors because each step depends on the one before it. This made training extremely slow and expensive.
+
+**B.** The Vanishing Gradient (Short-Term Memory)
+Even though LSTMs were designed to have "memory," they still struggle with Long-Range Dependencies.  
+
+The Problem: In a long paragraph, the mathematical signal (the "gradient") from the first sentence becomes so weak by the time it reaches the last sentence that the model "forgets" the original context. This is known as the Vanishing Gradient problem.
+
+**C.** The "Information Bottleneck" in Encoder-Decoders
+In older Encoder-Decoder setups, the Encoder would try to squash an entire 50-word sentence into a single, fixed-size vector (called a Context Vector).  
+
+The Problem: Imagine trying to summarize an entire legal contract into one single sentence. You’re bound to lose critical details. The Decoder then has to try and rebuild the output from that one tiny, overloaded vector.
 
 ### Self-attention = a word looking at other words in the same sentence to understand its meaning.
 
