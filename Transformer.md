@@ -1,6 +1,12 @@
 
 # Transformer Architecture
 
+## What and why Transformers:
+ Transformers in natural language processing (NLP) are a type of deep learning model that use self-attention mechanisms to analyze and process natural language data. They are encoder-decoder models that can be used for many application, including machine translation.
+
+- Example: Language Translation -> Google Translation app
+
+
 ### Self-attention = a word looking at other words in the same sentence to understand its meaning.
 
 - Eg: Apple(company) launched a new phone while I was eating the apple (fruit) -> self-attention will understand the apple is a fruit or it is iphone company very well 
