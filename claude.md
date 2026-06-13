@@ -15,6 +15,7 @@ Call the scorpion's future skill I wanted to build an automatic job search which
 ## SKILL:
 A skill is a markdown instruction file (SKILL.md), it is like standard operating procedure (SOP).
 with out a skill, claude will guess and it will implement like what it thinks about.
+A skill = a recipe file Claude reads before doing a complex task, so it follows environment-specific best practices rather than guessing. It's invisible to you as a user
 It encodes:
 
  - Which libraries/tools to use
@@ -22,3 +23,22 @@ It encodes:
  - Step-by-step best practices
  - Common pitfalls to avoid
  - Output format expectations
+
+### Claude Technical skills
+ - Debugging Specific frameworks (React, Python, etc...)
+ - Writing unit tests automatically
+ - Code review and refactoring
+ - API Integration helpers
+ - Database query builders
+ - Documentation generators
+ - Security auditing code.
+ - Migrating code from one technology to other technology
+       - Structural changes
+       - Behavioral
+       - Review changes
+### Chat Skills mostly are non-technical
+ - Writing proposals, thumbnails, presentations
+ - Analyzing sales data, pipelines
+ - Content research and writing
+ - Linkedin Posts, email campaigns
+ - Basically anything business or content related
