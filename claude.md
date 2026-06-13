@@ -59,5 +59,5 @@ It encodes:
     + references/
     + accessed only if requred
 
-
-       
+### Yaml FRONTMATTER ANATOMY    
+<img width="737" height="495" alt="image" src="https://github.com/user-attachments/assets/78a15fe2-3db1-4a00-a9f6-b50c4507e707" />
