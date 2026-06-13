@@ -61,3 +61,17 @@ It encodes:
 
 ### Yaml FRONTMATTER ANATOMY    
 <img width="737" height="495" alt="image" src="https://github.com/user-attachments/assets/78a15fe2-3db1-4a00-a9f6-b50c4507e707" />
+<img width="787" height="497" alt="image" src="https://github.com/user-attachments/assets/699ea664-3c92-4f57-afc3-ccc42a80dfcf" />
+
+### Ways of CREATE a CLAUDE SKILL
+- SKILL CREATOR (GUI TOOL)
+- MANUAL CREATION (MD + YAML files)
+  * Write SKILL.md file
+  * Edit SKILL.yaml for config
+  * Customize behavior & Metadata
+  * Handle Complex Skills
+- CLAUDE CODE (REPO & MCP APP)
+  * Create Skill folder
+  * Version Control in repo
+  * Develop modular skills
+  * Integrate with MCP/cloud tools
