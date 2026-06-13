@@ -42,3 +42,22 @@ It encodes:
  - Content research and writing
  - Linkedin Posts, email campaigns
  - Basically anything business or content related
+
+### How Skill Stay Lightweight yet powerfull (Progressive Disclosure)
+ - Level1: Metdata (YAML Frontmatter)
+    * Name
+    * Description
+    * When to use this skill
+    * Minimal routing context
+ - Level2: Core Instructions (Skill.md)
+    * Step-by-step workflow
+    * Best practices
+    * Examples
+    * Error Handling
+ - Level 3: Supporting Resources
+    + scripts/
+    + references/
+    + accessed only if requred
+
+
+       
