@@ -17,6 +17,14 @@
 # Plugins:
     - Package multiple customizations into distributable units
      - Slash commands, subagents, MCP configurations, hooks, skills
+# Essential documents:
+  - PRD
+  - Teh APP Flow
+  - The Tech Stack
+  - Content Guidelines
+  - The Backend Schema
+  - The Implementation PLAN
+<img width="1866" height="947" alt="image" src="https://github.com/user-attachments/assets/3e5e7c58-98aa-41f8-a0c0-207d8aef54db" />
 
 # PRD:
  - Clear description of what the app does
